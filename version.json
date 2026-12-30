@@ -1,12 +1,12 @@
 {
-  "version": "1.3.8",
+  "version": "1.3.9",
   "parts": [
-    "ContractFiller-1.3.8.zip.part-aa",
-    "ContractFiller-1.3.8.zip.part-ab",
-    "ContractFiller-1.3.8.zip.part-ac",
-    "ContractFiller-1.3.8.zip.part-ad",
-    "ContractFiller-1.3.8.zip.part-ae",
-    "ContractFiller-1.3.8.zip.part-af"
+    "ContractFiller-1.3.9.zip.part-aa",
+    "ContractFiller-1.3.9.zip.part-ab",
+    "ContractFiller-1.3.9.zip.part-ac",
+    "ContractFiller-1.3.9.zip.part-ad",
+    "ContractFiller-1.3.9.zip.part-ae",
+    "ContractFiller-1.3.9.zip.part-af"
   ],
-  "sha256": "80429c1223b7f4a7ba21102039da74412d149621a6054147a88a02a884a0f41a"
+  "sha256": "1a03d688e8e070f80a219ed8f174772e94580b684c89a42ff7cf0b6c6fbf2cfe"
 }
